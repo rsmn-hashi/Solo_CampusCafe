@@ -1,0 +1,104 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Amara's Clover Cafe — Gallery</title>
+  <style>
+    :root { --bg-main: #f5f3ff; --surface: #ffffff; --primary: #4c1d95; --secondary: #3b82f6; --pastel-purple: #ddd6fe; --pastel-blue: #dbeafe; --accent: #7c3aed; --text-dark: #1e1b4b; --text-muted: #5b21b6; --border: #c4b5fd; }
+    * { box-sizing: border-box; margin: 0; padding: 0; font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; }
+    body { background: linear-gradient(180deg, #ede9fe 0%, #e0f2fe 50%, #f5f3ff 100%); color: var(--text-dark); line-height: 1.6; min-height: 100vh; display: flex; flex-direction: column; }
+    header { background: rgba(255, 255, 255, 0.88); backdrop-filter: blur(10px); border-bottom: 1px solid var(--border); padding: 1rem 2rem; display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 1rem; position: sticky; top: 0; z-index: 10; }
+    .brand { font-size: 1.4rem; font-weight: 700; color: var(--primary); }
+    nav ul { list-style: none; display: flex; gap: 0.8rem; flex-wrap: wrap; }
+    nav a { color: var(--primary); text-decoration: none; font-weight: 600; padding: 0.45rem 0.9rem; border-radius: 20px; background: var(--pastel-purple); transition: all 0.2s ease; }
+    nav a:hover, nav a:focus, nav a.active { background: linear-gradient(to right, #60a5fa, #a855f7); color: #ffffff; outline: none; }
+    main { max-width: 1050px; width: 100%; margin: 2rem auto; padding: 0 1.5rem; flex: 1; }
+    h1 { color: var(--primary); font-size: 2rem; margin-bottom: 0.4rem; }
+    .gallery-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 1.5rem; margin-top: 1.5rem; }
+    figure { background: rgba(255, 255, 255, 0.92); border: 1px solid var(--border); border-radius: 14px; padding: 1rem; text-align: center; box-shadow: 0 4px 14px rgba(124, 58, 237, 0.1); }
+    figure img { width: 100%; height: 260px; object-fit: cover; border-radius: 10px; display: block; background: linear-gradient(135deg, #ede9fe, #dbeafe); }
+    figcaption { margin-top: 0.75rem; font-size: 0.9rem; color: var(--text-muted); font-style: italic; }
+    footer { background: linear-gradient(to right, #ddd6fe, #bae6fd); color: #311042; text-align: center; padding: 1.5rem; margin-top: 3rem; font-weight: 500; border-top: 1px solid var(--border); }
+    @media (max-width: 650px) { header { flex-direction: column; text-align: center; } .gallery-grid { grid-template-columns: 1fr; } }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="brand">🍀 Amara's Clover Cafe</div>
+    <nav aria-label="Main Navigation">
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="menu.html">Menu</a></li>
+        <li><a href="gallery.html" class="active">Gallery</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <h1>Cafe Gallery</h1>
+    <p>Take a look inside our cozy pastel space and student favorites.</p>
+
+    <div class="gallery-grid">
+      <figure>
+        <img 
+          src="images/cafe1.jpg" 
+          alt="Signature Amara's Clover Iced Latte paired with a butter croissant" 
+          onerror="this.src='https://placeholder.com'" 
+        />
+        <figcaption>Signature Amara's Clover Iced Latte paired with a butter croissant.</figcaption>
+      </figure>
+
+      <figure>
+        <img 
+          src="images/cafe2.jpg" 
+          alt="Quiet study corners with free Wi-Fi and outlets for students" 
+          onerror="this.src='https://placeholder.com'" 
+        />
+        <figcaption>Quiet study corners with free Wi-Fi and outlets for students.</figcaption>
+      </figure>
+
+      <figure>
+        <img 
+          src="images/cafe3.jpg" 
+          alt="Freshly baked pastries displayed on pastel ceramic plates" 
+          onerror="this.src='https://placeholder.com'" 
+        />
+        <figcaption>Freshly baked pastries straight from the oven every morning.</figcaption>
+      </figure>
+
+      <figure>
+        <img 
+          src="images/cafe4.jpg" 
+          alt="Refreshing fruit coolers and butterfly pea fizz drinks" 
+          onerror="this.src='https://placeholder.com'" 
+        />
+        <figcaption>Sparkling fruit coolers—perfect for warm afternoons after class.</figcaption>
+      </figure>
+
+      <figure>
+        <img 
+          src="images/cafe5.jpg" 
+          alt="Cozy pastel aesthetic counter and espresso bar" 
+          onerror="this.src='https://placeholder.com'" 
+        />
+        <figcaption>Our pastel espresso bar where every drink is handcrafted to order.</figcaption>
+      </figure>
+
+      <figure>
+        <img 
+          src="images/cafe6.jpg" 
+          alt="Group study table setup with coffee and snacks" 
+          onerror="this.src='https://placeholder.com'" 
+        />
+        <figcaption>Spacious group tables ideal for project brainstorming and review sessions.</figcaption>
+      </figure>
+    </div>
+  </main>
+
+  <footer>
+    <p>&copy; 2026 Amara's Clover Cafe — Created by Anica Kate Parrocha</p>
+  </footer>
+</body>
+</html>

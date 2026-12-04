@@ -1,0 +1,171 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Amara's Clover Cafe — Menu</title>
+  <style>
+    :root { --bg-main: #f5f3ff; --surface: #ffffff; --primary: #4c1d95; --secondary: #3b82f6; --pastel-purple: #ddd6fe; --pastel-blue: #dbeafe; --accent: #7c3aed; --text-dark: #1e1b4b; --text-muted: #5b21b6; --border: #c4b5fd; }
+    * { box-sizing: border-box; margin: 0; padding: 0; font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; }
+    body { background: linear-gradient(180deg, #ede9fe 0%, #e0f2fe 50%, #f5f3ff 100%); color: var(--text-dark); line-height: 1.6; min-height: 100vh; display: flex; flex-direction: column; }
+    header { background: rgba(255, 255, 255, 0.88); backdrop-filter: blur(10px); border-bottom: 1px solid var(--border); padding: 1rem 2rem; display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 1rem; position: sticky; top: 0; z-index: 10; }
+    .brand { font-size: 1.4rem; font-weight: 700; color: var(--primary); }
+    nav ul { list-style: none; display: flex; gap: 0.8rem; flex-wrap: wrap; }
+    nav a { color: var(--primary); text-decoration: none; font-weight: 600; padding: 0.45rem 0.9rem; border-radius: 20px; background: var(--pastel-purple); transition: all 0.2s ease; }
+    nav a:hover, nav a:focus, nav a.active { background: linear-gradient(to right, #60a5fa, #a855f7); color: #ffffff; outline: none; }
+    main { max-width: 1050px; width: 100%; margin: 2rem auto; padding: 0 1.5rem; flex: 1; }
+    h1 { color: var(--primary); font-size: 2rem; margin-bottom: 0.4rem; }
+    .menu-category { color: #2563eb; font-size: 1.15rem; margin: 1.75rem 0 0.75rem; font-weight: 700; }
+    .grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1.25rem; }
+    .card { background: rgba(255, 255, 255, 0.92); border: 1px solid var(--border); border-radius: 14px; padding: 1.25rem; box-shadow: 0 4px 14px rgba(96, 165, 250, 0.12); transition: transform 0.2s; display: flex; justify-content: space-between; align-items: center; gap: 0.9rem; }
+    .card:hover { transform: translateY(-3px); }
+    .card-info { flex: 1; }
+    .card h3 { color: var(--primary); font-size: 1.05rem; margin-bottom: 0.35rem; }
+    .card p { font-size: 0.9rem; }
+    .item-photo { width: 82px; height: 82px; flex-shrink: 0; border-radius: 10px; object-fit: cover; border: 2px solid var(--pastel-purple); background: linear-gradient(135deg, #ede9fe, #dbeafe); }
+    .price { display: inline-block; background: var(--pastel-blue); color: #1d4ed8; font-weight: 700; font-size: 0.85rem; padding: 0.15rem 0.6rem; border-radius: 12px; margin-bottom: 0.45rem; }
+    footer { background: linear-gradient(to right, #ddd6fe, #bae6fd); color: #311042; text-align: center; padding: 1.5rem; margin-top: 3rem; font-weight: 500; border-top: 1px solid var(--border); }
+    @media (max-width: 900px) { .grid { grid-template-columns: repeat(2, 1fr); } }
+    @media (max-width: 600px) { header { flex-direction: column; text-align: center; } .grid { grid-template-columns: 1fr; } }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="brand">🍀 Amara's Clover Cafe</div>
+    <nav aria-label="Main Navigation">
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="menu.html" class="active">Menu</a></li>
+        <li><a href="gallery.html">Gallery</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <h1>Our Student-Friendly Menu</h1>
+    <p>Crafted fresh daily for students—affordable, delicious, and made to order.</p>
+
+    <div class="menu-category">☕ Coffee</div>
+    <div class="grid">
+      <article class="card">
+        <div class="card-info">
+          <h3>Iced Spanish Latte</h3>
+          <span class="price">₱75</span>
+          <p>Smooth local espresso blended with chilled milk and sweet condensed milk.</p>
+        </div>
+        <img src="images/spanish-latte.jpg" alt="Iced Spanish Latte" class="item-photo" onerror="this.src='https://placeholder.com'" />
+      </article>
+
+      <article class="card">
+        <div class="card-info">
+          <h3>Lavender Vanilla Latte</h3>
+          <span class="price">₱85</span>
+          <p>Creamy iced coffee infused with subtle floral lavender and vanilla syrup.</p>
+        </div>
+        <img src="images/lavender-latte.jpg" alt="Lavender Vanilla Latte" class="item-photo" onerror="this.src='https://placeholder.com'" />
+      </article>
+
+      <article class="card">
+        <div class="card-info">
+          <h3>Iced Americano</h3>
+          <span class="price">₱60</span>
+          <p>Bold double-shot Benguet espresso over ice—ideal for early classes.</p>
+        </div>
+        <img src="images/americano.jpg" alt="Iced Americano" class="item-photo" onerror="this.src='https://placeholder.com'" />
+      </article>
+    </div>
+
+    <div class="menu-category">🥐 Pastries</div>
+    <div class="grid">
+      <article class="card">
+        <div class="card-info">
+          <h3>Ube Cheese Pandesal</h3>
+          <span class="price">₱45</span>
+          <p>Soft purple yam bread roll baked warm with a creamy cheese filling inside.</p>
+        </div>
+        <img src="images/ube-pandesal.jpg" alt="Ube Cheese Pandesal" class="item-photo" onerror="this.src='https://placeholder.com'" />
+      </article>
+
+      <article class="card">
+        <div class="card-info">
+          <h3>Blueberry Cream Croissant</h3>
+          <span class="price">₱70</span>
+          <p>Flaky butter croissant topped with sweet blueberry jam and light cream.</p>
+        </div>
+        <img src="images/blueberry-croissant.jpg" alt="Blueberry Cream Croissant" class="item-photo" onerror="this.src='https://placeholder.com'" />
+      </article>
+
+      <article class="card">
+        <div class="card-info">
+          <h3>White Choco Chip Cookie</h3>
+          <span class="price">₱50</span>
+          <p>Chewy golden cookie baked fresh daily with creamy white chocolate chunks.</p>
+        </div>
+        <img src="images/choco-cookie.jpg" alt="White Choco Chip Cookie" class="item-photo" onerror="this.src='https://placeholder.com'" />
+      </article>
+
+      <article class="card">
+        <div class="card-info">
+          <h3>Classic Cinnamon Roll</h3>
+          <span class="price">₱65</span>
+          <p>Warm swirled pastry dusted with cinnamon sugar and light vanilla glaze.</p>
+        </div>
+        <img src="images/cinnamon-roll.jpg" alt="Classic Cinnamon Roll" class="item-photo" onerror="this.src='https://placeholder.com'" />
+      </article>
+
+      <article class="card">
+        <div class="card-info">
+          <h3>Ham & Cheese Ensaymada</h3>
+          <span class="price">₱60</span>
+          <p>Fluffy sweet brioche topped with whipped butter, shredded cheese, and ham.</p>
+        </div>
+        <img src="images/ensaymada.jpg" alt="Ham and Cheese Ensaymada" class="item-photo" onerror="this.src='https://placeholder.com'" />
+      </article>
+
+      <article class="card">
+        <div class="card-info">
+          <h3>Mini Blueberry Muffin</h3>
+          <span class="price">₱55</span>
+          <p>Soft vanilla muffin bursting with sweet blueberries and a crumbly sugar top.</p>
+        </div>
+        <img src="images/blueberry-muffin.jpg" alt="Mini Blueberry Muffin" class="item-photo" onerror="this.src='https://placeholder.com'" />
+      </article>
+    </div>
+
+    <div class="menu-category">🍓 Fruit Drinks</div>
+    <div class="grid">
+      <article class="card">
+        <div class="card-info">
+          <h3>Blueberry Butterfly Pea Fizz</h3>
+          <span class="price">₱75</span>
+          <p>Sparkling blueberry refresher layered with pastel purple butterfly pea tea.</p>
+        </div>
+        <img src="images/butterfly-fizz.jpg" alt="Blueberry Butterfly Pea Fizz" class="item-photo" onerror="this.src='https://placeholder.com'" />
+      </article>
+
+      <article class="card">
+        <div class="card-info">
+          <h3>Strawberry Milk Cooler</h3>
+          <span class="price">₱80</span>
+          <p>Sweet crushed strawberries swirled into chilled fresh milk over ice.</p>
+        </div>
+        <img src="images/strawberry-milk.jpg" alt="Strawberry Milk Cooler" class="item-photo" onerror="this.src='https://placeholder.com'" />
+      </article>
+
+      <article class="card">
+        <div class="card-info">
+          <h3>Lychee Berry Iced Tea</h3>
+          <span class="price">₱65</span>
+          <p>Crisp house-brewed iced tea shaken with sweet lychee and mixed berries.</p>
+        </div>
+        <img src="images/lychee-tea.jpg" alt="Lychee Berry Iced Tea" class="item-photo" onerror="this.src='https://placeholder.com'" />
+      </article>
+    </div>
+  </main>
+
+  <footer>
+    <p>&copy; 2026 Amara's Clover Cafe — Created by Anica Kate Parrocha</p>
+  </footer>
+</body>
+</html>

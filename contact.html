@@ -1,0 +1,112 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Amara's Clover Cafe — Contact</title>
+  <style>
+    :root { --bg-main: #f5f3ff; --surface: #ffffff; --primary: #4c1d95; --secondary: #3b82f6; --pastel-purple: #ddd6fe; --pastel-blue: #dbeafe; --accent: #7c3aed; --text-dark: #1e1b4b; --text-muted: #5b21b6; --border: #c4b5fd; }
+    * { box-sizing: border-box; margin: 0; padding: 0; font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; }
+    body { background: linear-gradient(180deg, #ede9fe 0%, #e0f2fe 50%, #f5f3ff 100%); color: var(--text-dark); line-height: 1.6; min-height: 100vh; display: flex; flex-direction: column; }
+    header { background: rgba(255, 255, 255, 0.88); backdrop-filter: blur(10px); border-bottom: 1px solid var(--border); padding: 1rem 2rem; display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 1rem; position: sticky; top: 0; z-index: 10; }
+    .brand { font-size: 1.4rem; font-weight: 700; color: var(--primary); }
+    nav ul { list-style: none; display: flex; gap: 0.8rem; flex-wrap: wrap; }
+    nav a { color: var(--primary); text-decoration: none; font-weight: 600; padding: 0.45rem 0.9rem; border-radius: 20px; background: var(--pastel-purple); transition: all 0.2s ease; }
+    nav a:hover, nav a:focus, nav a.active { background: linear-gradient(to right, #60a5fa, #a855f7); color: #ffffff; outline: none; }
+    main { max-width: 1050px; width: 100%; margin: 2rem auto; padding: 0 1.5rem; flex: 1; }
+    h1 { color: var(--primary); font-size: 2rem; margin-bottom: 0.4rem; text-align: center; }
+    .subtitle { text-align: center; margin-bottom: 2rem; }
+    .contact-layout { display: grid; grid-template-columns: 1fr 1.3fr; gap: 1.75rem; align-items: start; }
+    .info-box, .form-box { background: rgba(255, 255, 255, 0.95); border: 1px solid var(--border); border-radius: 16px; padding: 2rem; box-shadow: 0 6px 20px rgba(139, 92, 246, 0.12); }
+    .info-box h2, .form-box h2 { color: var(--primary); font-size: 1.35rem; margin-bottom: 1rem; }
+    .info-item { margin-bottom: 1.1rem; }
+    .info-item strong { display: block; color: #2563eb; font-size: 0.95rem; }
+    .info-item a { color: var(--primary); text-decoration: none; font-weight: 500; }
+    .info-item a:hover { text-decoration: underline; }
+    .form-group { display: flex; flex-direction: column; margin-bottom: 1.1rem; }
+    label { font-weight: 600; margin-bottom: 0.35rem; color: var(--primary); }
+    input, select, textarea { padding: 0.75rem; border: 1px solid var(--border); border-radius: 10px; font-size: 1rem; background: #faf8ff; }
+    input:focus, select:focus, textarea:focus { outline: 2px solid #8b5cf6; border-color: #8b5cf6; }
+    .btn { display: inline-block; background: linear-gradient(to right, #3b82f6, #8b5cf6); color: #ffffff; padding: 0.75rem 1.6rem; border-radius: 25px; text-decoration: none; font-weight: 700; border: none; cursor: pointer; box-shadow: 0 4px 12px rgba(139, 92, 246, 0.3); }
+    .btn:hover { opacity: 0.92; }
+    footer { background: linear-gradient(to right, #ddd6fe, #bae6fd); color: #311042; text-align: center; padding: 1.5rem; margin-top: 3rem; font-weight: 500; border-top: 1px solid var(--border); }
+    @media (max-width: 768px) { .contact-layout { grid-template-columns: 1fr; } }
+    @media (max-width: 600px) { header { flex-direction: column; text-align: center; } }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="brand">🍀 Amara's Clover Cafe</div>
+    <nav aria-label="Main Navigation">
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="menu.html">Menu</a></li>
+        <li><a href="gallery.html">Gallery</a></li>
+        <li><a href="contact.html" class="active">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <h1>Contact & Pre-Order</h1>
+    <p class="subtitle">Reach out to us directly or send a pre-order before your next class!</p>
+
+    <div class="contact-layout">
+      <section class="info-box">
+        <h2>📍 Cafe Information</h2>
+        <div class="info-item">
+          <strong>Location</strong>
+          <p>2nd Floor, Student Center Building (beside Campus Library)</p>
+        </div>
+        <div class="info-item">
+          <strong>Store Hours</strong>
+          <p>Monday – Saturday: 7:00 AM – 8:30 PM<br />Sunday: Closed</p>
+        </div>
+        <div class="info-item">
+          <strong>Phone / Viber</strong>
+          <p><a href="tel:09196412566">09196412566</a></p>
+        </div>
+        <div class="info-item">
+          <strong>Email</strong>
+          <p><a href="mailto:zenzyavin@gmail.com">zenzyavin@gmail.com</a></p>
+        </div>
+        <div class="info-item">
+          <strong>Instagram</strong>
+          <p><a href="https://instagram.com" target="_blank">@jooyeonki</a></p>
+        </div>
+      </section>
+
+      <section class="form-box">
+        <h2>💌 Send a Message or Pre-Order</h2>
+        <form action="#" method="post">
+          <div class="form-group">
+            <label for="name">Full Name *</label>
+            <input type="text" id="name" name="name" placeholder="e.g., Amara Kailee Praxemont" required />
+          </div>
+          <div class="form-group">
+            <label for="email">Email Address *</label>
+            <input type="email" id="email" name="email" placeholder="e.g., Amara@student.edu.ph" required />
+          </div>
+          <div class="form-group">
+            <label for="type">Inquiry Type</label>
+            <select id="type" name="type">
+              <option value="preorder">Drink / Pastry Pre-Order</option>
+              <option value="reservation">Study Table Reservation</option>
+              <option value="feedback">General Question / Feedback</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label for="msg">Order Details or Message</label>
+            <textarea id="msg" name="msg" rows="4" placeholder="Tell us what you'd like to order or ask..."></textarea>
+          </div>
+          <button type="submit" class="btn">Send Request</button>
+        </form>
+      </section>
+    </div>
+  </main>
+
+  <footer>
+    <p>&copy; 2026 Amara's Clover Cafe — Created by Anica Kate Parrocha</p>
+  </footer>
+</body>
+</html>
